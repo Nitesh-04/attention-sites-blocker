@@ -1,0 +1,44 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Attention - Sites Blocker</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header class="header">
+        <div class="logo" aria-hidden="true">⏳</div>
+        <div class="title-group">
+          <h1>Attention Sites</h1>
+          <p class="subtitle">Block distracting sites with one click.</p>
+        </div>
+      </header>
+
+      <section class="card">
+        <div class="row">
+          <div class="label">Current tab</div>
+          <div id="current-url" class="current-url" title="Active tab URL"></div>
+        </div>
+        <div class="actions">
+          <button id="block-current" class="btn btn-primary">Add current site</button>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Your block list</h2>
+        <form id="add-form" class="input-row">
+          <input id="pattern" placeholder="e.g. *facebook.com* or https://twitter.com/*" />
+          <button type="submit" class="btn">Add</button>
+        </form>
+        <ul id="list" class="chips"></ul>
+      </section>
+
+      <footer class="footer">
+        <a href="#" id="open-options" class="link">Manage full list in Options</a>
+      </footer>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+  </html>

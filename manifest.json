@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Attention Sites Blocker",
+  "version": "1.0.0",
+  "description": "Add sites you want to avoid; tabs matching your list close automatically.",
+  "permissions": [
+    "storage",
+    "tabs"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "action": {
+    "default_title": "Attention Sites Blocker",
+    "default_popup": "popup.html"
+  },
+  "options_page": "options.html",
+  "background": {
+    "service_worker": "background.js"
+  }
+}
